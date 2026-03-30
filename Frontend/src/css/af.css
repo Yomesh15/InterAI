@@ -1,0 +1,106 @@
+.after-features {
+  padding: 80px 20px;
+  background: #0f172a;
+  color: white;
+}
+
+.af-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* Left Side */
+.af-left {
+  flex: 1;
+}
+
+.af-left h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.af-left p {
+  color: #cbd5f5;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Stats */
+.af-stats {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.stat h3 {
+  font-size: 1.8rem;
+  color: #38bdf8;
+}
+
+.stat span {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+/* Button */
+.af-btn {
+  padding: 12px 25px;
+  border: none;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.af-btn:hover {
+  background: #0ea5e9;
+}
+
+/* Right Side */
+.af-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.af-right img {
+  width: 100%;
+  max-width: 350px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* 🔥 Responsive */
+@media (max-width: 900px) {
+  .af-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .af-stats {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .af-left h2 {
+    font-size: 2rem;
+  }
+
+  .af-stats {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

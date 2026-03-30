@@ -1,0 +1,156 @@
+/* interview.css */
+
+/* -------------------
+   General Page Styling
+------------------- */
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #d9e4ff);
+  color: #1a1a1a;
+}
+
+.interview-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* -------------------
+   Container Styling
+------------------- */
+.interview-container {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  max-width: 700px;
+  width: 100%;
+  animation: fadeIn 1s ease-out;
+}
+
+/* Title */
+.interview-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2a2a72;
+}
+
+/* Question Box */
+.question-box {
+  background-color: #eef3ff;
+  border-left: 6px solid #2a2a72;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.question-box h3 {
+  margin: 0 0 5px;
+  font-size: 1.2rem;
+}
+
+.question-box p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Answer Box */
+.answer-box textarea {
+  width: 100%;
+  border: 2px solid #d0d0ff;
+  border-radius: 10px;
+  padding: 12px 15px;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 80px;
+  transition: border 0.3s ease;
+}
+
+.answer-box textarea:focus {
+  outline: none;
+  border-color: #2a2a72;
+  box-shadow: 0 0 10px rgba(42, 42, 114, 0.2);
+}
+
+/* Button */
+.next-btn {
+  display: block;
+  width: 100%;
+  background-color: #2a2a72;
+  color: #fff;
+  font-size: 1.1rem;
+  padding: 12px 0;
+  margin-top: 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.next-btn:hover {
+  background-color: #1f1f55;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Score Display */
+.interview-container h3 {
+  text-align: center;
+  color: #2a2a72;
+  margin-top: 25px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .interview-container {
+    padding: 25px 20px;
+  }
+
+  .question-box {
+    padding: 12px 15px;
+  }
+
+  .interview-container h2 {
+    font-size: 1.8rem;
+  }
+
+  .next-btn {
+    font-size: 1rem;
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .interview-container {
+    padding: 20px 15px;
+  }
+
+  .question-box h3 {
+    font-size: 1.1rem;
+  }
+
+  .question-box p {
+    font-size: 0.95rem;
+  }
+
+  .answer-box textarea {
+    font-size: 0.95rem;
+  }
+
+  .next-btn {
+    font-size: 0.95rem;
+    padding: 10px 0;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
