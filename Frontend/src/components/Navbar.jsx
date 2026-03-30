@@ -42,7 +42,7 @@ const Navbar = () => {
             <li>
               {!token ? (
                 <button
-                  className="btn"
+                  className="btn btnhm"
                   onClick={() => {
                     setShowLogin(true)
                     scrollToTop()

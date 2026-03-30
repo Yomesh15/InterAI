@@ -70,6 +70,14 @@
   }
 }
 
+@media (max-width: 500px) {
+  .about-text{
+    margin-top: 78px;
+  }
+  .about-image{
+    margin-left: 52px;
+  }
+}
 /* Mobile */
 @media (max-width: 500px) {
   .about-text h1 {
