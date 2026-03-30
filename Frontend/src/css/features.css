@@ -53,12 +53,17 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+@media (max-width: 768px) {
+  .features-container {
+      overflow: hidden;
+  }
+}
 
 @media (max-width: 500px) {
   .features-container {
     grid-template-columns: 1fr;
   }
-
+  
   .features-title {
     font-size: 28px;
   }
